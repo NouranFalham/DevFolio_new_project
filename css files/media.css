@@ -1,0 +1,123 @@
+/* Navbar */
+@media screen and (max-width: 992px) {
+    .nav-links .line::after
+    {
+        display: none;
+    }
+}
+@media screen and (max-width: 992px)
+{
+    .container 
+    {
+        width: 85%;
+    }
+}
+/* End Of Navbar */
+/* Header */
+@media screen and (max-width: 992px) {
+    .header
+    {
+        background-position: center;
+    }
+    .header h1
+    {
+        font-size: 5.2rem ;
+        text-align: center;
+    }
+}
+@media screen and (max-width: 768px) {
+    .header h1
+    {
+        font-size: 3rem !important;
+        text-align: center;
+    }
+    .header .text-area::after
+    {
+        font-size: 1.5rem;
+    }
+    .header
+    {
+        background-position: center;
+    }
+}
+
+/* End Of Header */
+
+/* Services */
+@media screen and (max-width: 992px) {
+    .service-item
+    {
+        height: 400px;
+    }
+}
+@media screen and (max-width: 768px)
+{
+    .services-title p::after
+    {
+        left: 44%;
+        top: 100%;
+    }
+}
+/* End Of Services */
+
+/* Portfolio */
+@media screen and (max-width: 768px)
+{
+    .portfolio-title p::after
+    {
+        left: 44%;
+        top: 100%;
+    }
+}
+/* Portfolio */
+
+/* Blog */
+@media screen and (max-width: 992px) {
+    .blog-itemm::after , .blog-item::after
+    {
+        top: 48%;
+    }
+
+}
+@media screen and (max-width: 768px) {
+    .blog-itemm::after , .blog-item::after
+    {
+        top: 200px
+    }
+    .blog-title p::after
+    {
+        left: 44%;
+        top: 100%;
+    }
+
+}
+/* End Of Blog */
+
+/* Contact */
+@media screen and (max-width: 992px)
+{
+     #contact .row 
+    {
+        padding-block: 15px;
+    }
+}
+@media screen and (max-width: 768px)
+{
+    #contact .container
+    {
+        width: 90%;
+    }
+    #contact .row 
+    {
+        padding-block: 15px;
+    }
+}
+/* End Of Contact */
+
+/* Footer */
+@media screen and (max-width: 768px) {
+    #footer .container
+    {
+        width: 100%;
+    }
+}
